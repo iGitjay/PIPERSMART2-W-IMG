@@ -1,0 +1,170 @@
+/* ============ CONTACT PAGE MAIN CONTAINER ============ */
+.contact-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  background-color: #f5f5f5;
+  min-height: 100vh;
+}
+
+/* ============ CONTACT HEADER ============ */
+.contact-header {
+  text-align: center;
+  margin-bottom: 60px;
+  padding: 40px;
+  background: linear-gradient(135deg, #1a1a1a 0%, #22c55e 100%);
+  color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  position: relative;
+}
+
+.back-button {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background-color: rgba(255, 255, 255, 0.2);
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: background-color 0.3s;
+}
+
+.back-button:hover {
+  background-color: rgba(255, 255, 255, 0.3);
+}
+
+.contact-header h1 {
+  margin: 0 0 15px;
+  font-size: 42px;
+  font-weight: bold;
+}
+
+.contact-header p {
+  margin: 0;
+  font-size: 18px;
+  opacity: 0.95;
+}
+
+/* ============ CONTACT CONTENT ============ */
+.contact-content {
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+}
+
+/* ============ CONTACT SECTIONS ============ */
+.contact-section {
+  background-color: white;
+  border-radius: 12px;
+  padding: 40px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  border-left: 4px solid #22c55e;
+}
+
+.contact-section h2 {
+  color: #1a1a1a;
+  font-size: 28px;
+  font-weight: bold;
+  margin: 0 0 30px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* ============ CONTACT DETAILS ============ */
+.contact-details {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  border: 1px solid #e9ecef;
+}
+
+.contact-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-color: #22c55e;
+}
+
+.contact-icon {
+  font-size: 48px;
+  min-width: 48px;
+}
+
+.contact-info h3 {
+  margin: 0 0 5px;
+  color: #1a1a1a;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.contact-info p {
+  margin: 0;
+  color: #666;
+  font-size: 16px;
+}
+
+/* ============ RESPONSIVE DESIGN ============ */
+@media (max-width: 768px) {
+  .contact-container {
+    padding: 20px 15px;
+  }
+
+  .contact-header {
+    padding: 30px 20px;
+  }
+
+  .contact-header h1 {
+    font-size: 32px;
+  }
+
+  .contact-header p {
+    font-size: 16px;
+  }
+
+  .contact-section {
+    padding: 25px 20px;
+  }
+
+  .contact-section h2 {
+    font-size: 24px;
+  }
+
+  .contact-item {
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+  }
+
+  .contact-icon {
+    font-size: 40px;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-header h1 {
+    font-size: 28px;
+  }
+
+  .contact-section h2 {
+    font-size: 20px;
+  }
+
+  .contact-info h3 {
+    font-size: 18px;
+  }
+}
